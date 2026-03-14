@@ -1,1 +1,1 @@
-# spendwise
+# leka-spendwise
